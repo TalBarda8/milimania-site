@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>מילימאניה: קרב מילים בעברית</title>
 <meta name="description" content="מילימאניה: קרב מילים בעברית. מרכיבים מילים משש אותיות, מנצחים יריבים בזמן אמת ומטפסים בליגות.">
-<meta name="theme-color" content="#0b5fe0">
+<meta name="theme-color" content="#2a17a8">
 <meta property="og:title" content="מילימאניה: קרב מילים בעברית">
 <meta property="og:description" content="מילימאניה: קרב מילים בעברית. מרכיבים מילים משש אותיות, מנצחים יריבים בזמן אמת ומטפסים בליגות.">
 <meta property="og:image" content="https://talbarda8.github.io/milimania-site/hero.jpg">
@@ -13,42 +13,55 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Rubik:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="home">
-<div class="sky">
+<div class="stage">
+<div class="rays" aria-hidden="true"></div>
 <header class="top">
-<a class="brand" href="index.html"><img src="icon.png" alt="" width="48" height="48"><span>מילימאניה</span></a>
+<a class="brand" href="index.html"><img src="icon.png" alt="" width="52" height="52"><span>מילימאניה</span></a>
 <nav aria-label="ניווט ראשי"><a href="index.html" class="on" aria-current="page">ראשי</a><a href="support.html">עזרה ותמיכה</a><a href="privacy.html">פרטיות</a><a href="terms.html">תנאי שימוש</a><a href="delete.html">מחיקת חשבון</a></nav>
 </header>
 <main class="hero">
-<div class="hero-art"><img src="hero.jpg" alt="הדמויות של מילימאניה: רובוט, ציפור, ענן, מפלצת, אקסולוטל ותנין, מתחת ללוגו המשחק" width="853" height="1160"></div>
 <div class="hero-text">
 <p class="soon">בקרוב ב-App Store</p>
-<h1>קרב מילים בעברית</h1>
-<p class="lead">שש אותיות, יריב אחד ושעון שרץ. מי שמרכיב יותר מילים מנצח.</p>
-<span class="tiles big" aria-hidden="true"><span class="tile c1">מ</span><span class="tile c2">נ</span><span class="tile c3">צ</span><span class="tile c4">ח</span><span class="tile c5">י</span><span class="tile c6">ם</span></span>
+<h1><span>קרב מילים</span> <span>בעברית!</span></h1>
+<p class="lead">שש אותיות, יריב אחד ושעון שרץ.<br>מי שמרכיב יותר מילים מנצח.</p>
+<a class="btn" href="#how">איך משחקים?</a>
+</div>
+<div class="hero-art">
+<div class="frame"><video autoplay muted loop playsinline poster="hero.jpg" width="853" height="1137" aria-label="הדמויות של מילימאניה מתחת ללוגו המשחק"><source src="hero.mp4" type="video/mp4"></video></div>
+<span class="tile float f1 t2" aria-hidden="true">ק</span><span class="tile float f2 t5" aria-hidden="true">ע</span><span class="tile float f3 t3" aria-hidden="true">ה</span>
+<span class="burst" aria-hidden="true">חינם!</span>
 </div>
 </main>
-<section class="features" aria-label="מה יש במשחק">
-<article class="feat f1"><span class="tile c1" aria-hidden="true">א</span><h2>מרכיבים מילים</h2><p>בכל משחק מקבלים שש אותיות. מוצאים כמה שיותר מילים לפני היריב.</p></article>
-<article class="feat f2"><span class="tile c4" aria-hidden="true">ב</span><h2>דו-קרב בזמן אמת</h2><p>משחקים מול שחקנים אמיתיים, צוברים גביעים ומטפסים בליגות ובטבלת המובילים.</p></article>
-<article class="feat f3"><span class="tile c3" aria-hidden="true">ג</span><h2>אוספים דמויות</h2><p>רובוט, ציפור, ענן, תנין ועוד. בוחרים דמות ופותחים פרסים במסלול הגביעים ובכרטיס העונה.</p></article>
+<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C 180 110 360 0 540 40 S 900 100 1080 45 S 1320 10 1440 55 V90 H0 Z"/></svg>
+</div>
+<section class="band crew">
+<h2>הכירו את החבורה</h2>
+<p class="sub">בוחרים דמות, יוצאים לקרב ופותחים עוד דמויות בדרך.</p>
+<ul class="chars"><li style="--c:#19d3f3"><img src="char-robot.jpg" alt="" width="300" height="300" loading="lazy"><span>רובוט</span></li><li style="--c:#2f7bff"><img src="char-bird.jpg" alt="" width="300" height="300" loading="lazy"><span>ציפור</span></li><li style="--c:#ff5fb0"><img src="char-cloud.jpg" alt="" width="300" height="300" loading="lazy"><span>ענן</span></li><li style="--c:#8c4bff"><img src="char-cyclops.jpg" alt="" width="300" height="300" loading="lazy"><span>קיקלופ</span></li><li style="--c:#ff9a1f"><img src="char-axolotl.jpg" alt="" width="300" height="300" loading="lazy"><span>אקסולוטל</span></li><li style="--c:#7ddc2b"><img src="char-croc.jpg" alt="" width="300" height="300" loading="lazy"><span>תנין</span></li></ul>
 </section>
-<section class="help-strip">
+<section class="band how" id="how">
+<h2>איך משחקים?</h2>
+<ol class="steps">
+<li><span class="tile t4" aria-hidden="true">1</span><h3>מקבלים שש אותיות</h3><p>בכל סיבוב מחכה לכם חידה חדשה של שש אותיות.</p></li>
+<li><span class="tile t3" aria-hidden="true">2</span><h3>מרכיבים מילים</h3><p>כל מילה שווה נקודות. השעון רץ, והיריב לא מחכה.</p></li>
+<li><span class="tile t5" aria-hidden="true">3</span><h3>מנצחים ומטפסים</h3><p>צוברים גביעים, עולים בליגות ופותחים פרסים במסלול הגביעים ובכרטיס העונה.</p></li>
+</ol>
+</section>
+<section class="band help">
+<div class="panel">
 <h2>צריכים עזרה?</h2>
 <p>שאלות, תקלות ורעיונות: <a href="mailto:milimaniasupport@gmail.com" dir="ltr">milimaniasupport@gmail.com</a></p>
 <a class="btn" href="support.html">עזרה ותמיכה</a>
-</section>
-
 </div>
-<footer class="ground">
-<div class="ground-in">
-<span class="tiles " aria-hidden="true"><span class="tile c1">מ</span><span class="tile c2">י</span><span class="tile c3">ל</span><span class="tile c4">י</span><span class="tile c5">ם</span></span>
+</section>
+<footer class="foot">
+<div class="foot-tiles" aria-hidden="true"><span class="tile t1" aria-hidden="true">מ</span><span class="tile t2" aria-hidden="true">י</span><span class="tile t3" aria-hidden="true">ל</span><span class="tile t4" aria-hidden="true">י</span><span class="tile t5" aria-hidden="true">ם</span></div>
 <nav aria-label="קישורים"><a href="support.html">עזרה ותמיכה</a><a href="privacy.html">פרטיות</a><a href="terms.html">תנאי שימוש</a><a href="delete.html">מחיקת חשבון</a></nav>
 <p>© 2026 Tal Barda · <a href="mailto:milimaniasupport@gmail.com" dir="ltr">milimaniasupport@gmail.com</a></p>
-</div>
 </footer>
 </body>
 </html>
